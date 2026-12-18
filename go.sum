@@ -284,8 +284,8 @@ github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRI
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/prometheus/client_golang v1.25.0 h1:cDtW1TcFsMi1RJc8khwCKB4VhzwV04aKqbYtNOXuiK0=
 github.com/prometheus/client_golang v1.25.0/go.mod h1:j2X/4/kaQHLPnmyEU8zjmkndo1T317VpCIQEml8LTKk=
-github.com/prometheus/client_golang/exp v0.0.0-20261217100609-5f7da297f39a h1:LE+XWVA3CWwxkj2kLqIS3//9WPBVekNR68glWNd/PnE=
-github.com/prometheus/client_golang/exp v0.0.0-20261217100609-5f7da297f39a/go.mod h1:5JU/7FEzRTkZTuupEetpdzfYPMgbq5ePqMqM0ZPIe5Q=
+github.com/prometheus/client_golang/exp v0.0.0-20261217223818-07a649b587de h1:1svjj2wn//Xu0zip4/bK+O4UfgIruj2mSn2Xkwci7dQ=
+github.com/prometheus/client_golang/exp v0.0.0-20261217223818-07a649b587de/go.mod h1:5JU/7FEzRTkZTuupEetpdzfYPMgbq5ePqMqM0ZPIe5Q=
 github.com/prometheus/client_model v0.6.3 h1:O0jaTVAYNxTHYInEPFJt5I3+sN8zqBtVMPTB1qyxiEo=
 github.com/prometheus/client_model v0.6.3/go.mod h1:gpN5P9S7Rr6Yr92PiQ+Ixvhf6JZEkF1dnxsYL2aPBEM=
 github.com/prometheus/common v0.74.0 h1:6iYW8MsYvmEnXFD9zLGgF0qmReaRhs3OMONu1c/nrLI=
@@ -392,8 +392,8 @@ golang.org/x/crypto v0.0.0-20191011191535-87dc89f01550/go.mod h1:yigFU9vqHzYiE8U
 golang.org/x/crypto v0.0.0-20200622213623-75b288015ac9/go.mod h1:LzIPMQfyMNhhGPhUkYOs5KpL4U8rLKemX1yGLhDgUto=
 golang.org/x/crypto v0.62.0 h1:fnfBGeDTM7ALeYoo88VbAksoKfWscObCOiUvImAbwZo=
 golang.org/x/crypto v0.62.0/go.mod h1:qywgRrkk8CUzHAezvsBJWGQjrBXHTAgebh8POubonFg=
-golang.org/x/exp v0.0.0-20261216152054-b7a3c825e62f h1:W1l8t+UAbZeRk1IneM1rdnoaOxjQyluKn0N4esjr668=
-golang.org/x/exp v0.0.0-20261216152054-b7a3c825e62f/go.mod h1:yQNWZSf4gBbOR5JnOhNe004XISHw2NlzKE9YD4krasM=
+golang.org/x/exp v0.0.0-20261217223541-e6460879a3b2 h1:GXOdt/zVdtsh7vJb9Gh5rNY5pJpQ35XWP22UahUGQYM=
+golang.org/x/exp v0.0.0-20261217223541-e6460879a3b2/go.mod h1:yQNWZSf4gBbOR5JnOhNe004XISHw2NlzKE9YD4krasM=
 golang.org/x/mod v0.2.0/go.mod h1:s0Qsj1ACt9ePp/hMypM3fl4fZqREWJwdYDEqhRiZZUA=
 golang.org/x/mod v0.3.0/go.mod h1:s0Qsj1ACt9ePp/hMypM3fl4fZqREWJwdYDEqhRiZZUA=
 golang.org/x/net v0.0.0-20190404232315-eb5bcb51f2a3/go.mod h1:t9HGtf8HONx5eT2rtn7q6eTqICYqUVnKs3thJo3Qplg=
