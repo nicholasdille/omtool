@@ -70,8 +70,8 @@ github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2 h1:iiic7id9bsOJRZIpEKcmh4dE
 github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2/go.mod h1:Hs2irXvYp2/iNM9B/cdCiBGFgXRWfeinOoIFuT9YGzg=
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.2 h1:uc7f5ELDSbtnQfkionOCP+HiFoUH9vdTRiurBXOuDfs=
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.2/go.mod h1:ka//rO0yb3zlbMV0nZrVBdfGjhUFIwOw+ItW3Wb7f6M=
-github.com/aws/smithy-go v1.31.2 h1:jJrhCt04FIToGIgaGlXMXSyT1i0UZ5jYTrQ561hCm9Y=
-github.com/aws/smithy-go v1.31.2/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
+github.com/aws/smithy-go v1.32.0 h1:5NA31XJg0zfhyeKUWhP+oaLjXOI+B1VbDdej8dVGiFw=
+github.com/aws/smithy-go v1.32.0/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
 github.com/bboreham/go-loser v0.0.0-20230920113527-fcc2c21820a3 h1:6df1vn4bBlDDo4tARvBm7l6KA9iVMnE3NWizDeWSrps=
 github.com/bboreham/go-loser v0.0.0-20230920113527-fcc2c21820a3/go.mod h1:CIWtjkly68+yqLPbvwwR/fjNJA/idrtULjZWh2v1ys0=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
@@ -392,8 +392,8 @@ golang.org/x/crypto v0.0.0-20191011191535-87dc89f01550/go.mod h1:yigFU9vqHzYiE8U
 golang.org/x/crypto v0.0.0-20200622213623-75b288015ac9/go.mod h1:LzIPMQfyMNhhGPhUkYOs5KpL4U8rLKemX1yGLhDgUto=
 golang.org/x/crypto v0.62.0 h1:fnfBGeDTM7ALeYoo88VbAksoKfWscObCOiUvImAbwZo=
 golang.org/x/crypto v0.62.0/go.mod h1:qywgRrkk8CUzHAezvsBJWGQjrBXHTAgebh8POubonFg=
-golang.org/x/exp v0.0.0-20261218190411-d2ce13eaf1d9 h1:M7FThQeYrYFhL8HklGRRHAxamyWjSOKidYFmgLNOEWw=
-golang.org/x/exp v0.0.0-20261218190411-d2ce13eaf1d9/go.mod h1:yQNWZSf4gBbOR5JnOhNe004XISHw2NlzKE9YD4krasM=
+golang.org/x/exp v0.0.0-20261221221335-b60be12c2001 h1:3lIWPYDjtq0tNi9p9znXm2uQA+O8wCwfsFJo1YX3iuo=
+golang.org/x/exp v0.0.0-20261221221335-b60be12c2001/go.mod h1:yQNWZSf4gBbOR5JnOhNe004XISHw2NlzKE9YD4krasM=
 golang.org/x/mod v0.2.0/go.mod h1:s0Qsj1ACt9ePp/hMypM3fl4fZqREWJwdYDEqhRiZZUA=
 golang.org/x/mod v0.3.0/go.mod h1:s0Qsj1ACt9ePp/hMypM3fl4fZqREWJwdYDEqhRiZZUA=
 golang.org/x/net v0.0.0-20190404232315-eb5bcb51f2a3/go.mod h1:t9HGtf8HONx5eT2rtn7q6eTqICYqUVnKs3thJo3Qplg=
@@ -439,8 +439,8 @@ google.golang.org/genproto v0.0.0-20261123191846-1e707ab9fbc2 h1:E6O8KnrpXBQr3/I
 google.golang.org/genproto v0.0.0-20261123191846-1e707ab9fbc2/go.mod h1:7LvCP6FlMUaDCoASNPADzlBkI9ygSiAA4GTfVhwQAkE=
 google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 h1:TVEW5ciB4lPlyo3RBDd2JTlUY0vAzMkPlU/qAzC+rqU=
 google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2/go.mod h1:3q/FqMoaJXT/mbOLAkZaCXuOEpmvBNwYXqdJKeN0gD0=
-google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 h1:nRxGKu/bucda0fwCwhBvJczVLFHRq7grKdRizz2j/r4=
-google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5 h1:wbNU9j/YZ5EwnOb2/8FLQWE0sEjJd8gtVNXKbe4HLrg=
+google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5/go.mod h1:OaIUM3+LpYcK2GXM4FTmhWoIq371Owdr+Cc7/BsYHHc=
 google.golang.org/grpc v1.86.0 h1:6fjQ2dP70r1tBE0hu+9JwTqJQFM4DtwWP/nh21yt97k=
 google.golang.org/grpc v1.86.0/go.mod h1:f7bX1I6BdLwkqJASE3AYJxCO7OojoaPuneadNRZujxg=
 google.golang.org/protobuf v1.36.12 h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=
