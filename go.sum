@@ -296,8 +296,8 @@ github.com/prometheus/procfs v0.23.0 h1:ad+S6FTkzwaMgacKLM5h6bNKExS+DMH0YiUwXItH
 github.com/prometheus/procfs v0.23.0/go.mod h1:3AVXO0FqLafyYFU/V/IQRZlC8Rgqz8Dm/x6pKLK+RIk=
 github.com/prometheus/prometheus v0.317.0 h1:UAookqhtgQdVoqOO7/wb3a5Cat/ddeESV1TNSgoEEA4=
 github.com/prometheus/prometheus v0.317.0/go.mod h1:uBFhyo6CHUv9xe4oBUkZeMSslXXVSrlZvGHSY6JWaCo=
-github.com/prometheus/sigv4 v0.5.0 h1:WWZDeiCPFTBJIniIa+pv3edYtPHtZxDAa5w5Tmp+UuQ=
-github.com/prometheus/sigv4 v0.5.0/go.mod h1:oLsQ72mP5bVxsIrFgv/gT2jY1devyRLZhAvrsWG4SEk=
+github.com/prometheus/sigv4 v0.6.0 h1:WJc479ivHJJEu4sv+asOtJ32Ib6M+2yrD9a2TUwZW9k=
+github.com/prometheus/sigv4 v0.6.0/go.mod h1:bKOdVzIaoIVEj5CqLB9A22sc6P3ft0pq/4F9cbsZmkQ=
 github.com/puzpuzpuz/xsync/v4 v4.5.0 h1:vOSWu6b57/emh+L/Cw0BeQfvxa/cogFywXHeGUxQxAg=
 github.com/puzpuzpuz/xsync/v4 v4.5.0/go.mod h1:VJDmTCJMBt8igNxnkQd86r+8KUeN1quSfNKu5bLYFQo=
 github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
